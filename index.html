@@ -1,0 +1,1153 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Truly Sorry Madamji 🍜🫖🥟💙</title>
+
+    <!-- Fonts with clean system fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#f0f7ff',
+                        glacier: '#e3f0fc',
+                        periwinkle: '#bdd9f5',
+                        skyAccent: '#5b9bd5',
+                        cobaltDeep: '#2563eb',
+                        navyInk: '#1e3a5f',
+                        strawberry: '#e3f0fc',
+                        strawberryMid: '#bdd9f5',
+                        strawberryDark: '#2563eb',
+                        strawberryDeep: '#1e3a5f',
+                        cocoa: '#1e3a5f',
+                        cocoaLight: '#3b6291',
+                        dudu: '#9C6B4E',
+                        butter: '#dceeff'
+                    },
+                    fontFamily: {
+                        cute: ['"Fredoka"', 'Comic Sans MS', 'cursive', 'sans-serif'],
+                        sans: ['"Nunito"', 'system-ui', '-apple-system', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        body {
+            background: linear-gradient(180deg, #f0f7ff 0%, #e3f0fc 52%, #edf6ff 100%);
+            color: #1e3a5f;
+            overflow-x: hidden;
+        }
+
+        .pastel-dots {
+            background-image: radial-gradient(#5b9bd5 1.25px, transparent 1.25px);
+            background-size: 28px 28px;
+            opacity: 0.18;
+            pointer-events: none;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(105vh) scale(0.75) rotate(-8deg);
+                opacity: 0;
+            }
+            15% { opacity: 0.72; }
+            85% { opacity: 0.72; }
+            100% {
+                transform: translateY(-15vh) scale(1.1) rotate(12deg);
+                opacity: 0;
+            }
+        }
+
+        .floating-item {
+            position: fixed;
+            bottom: -40px;
+            pointer-events: none;
+            z-index: 0;
+            animation: floatUp linear infinite;
+        }
+
+        @keyframes frameWiggle {
+            0%, 100% { transform: rotate(0deg) scale(1); }
+            20% { transform: rotate(-2.5deg) scale(1.02); }
+            45% { transform: rotate(2.5deg) scale(1.03); }
+            70% { transform: rotate(-1.5deg) scale(1.01); }
+        }
+
+        .anim-wiggle {
+            animation: frameWiggle 0.65s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        @keyframes heartPopFloat {
+            0% { transform: translateY(0) scale(0.5); opacity: 0; }
+            30% { opacity: 1; transform: translateY(-14px) scale(1.15); }
+            100% { transform: translateY(-54px) scale(0.95); opacity: 0; }
+        }
+
+        .pop-heart {
+            position: fixed;
+            pointer-events: none;
+            z-index: 60;
+            animation: heartPopFloat 1.2s ease-out forwards;
+        }
+
+        @keyframes stampBounce {
+            0% { transform: scale(1.7) rotate(-14deg); opacity: 0; }
+            65% { transform: scale(0.92) rotate(-4deg); opacity: 1; }
+            100% { transform: scale(1) rotate(-6deg); opacity: 1; }
+        }
+
+        .stamp-badge {
+            animation: stampBounce 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+
+        @keyframes steamDrift {
+            0% { transform: translateY(4px) scaleX(0.96); opacity: 0.25; }
+            50% { transform: translateY(-5px) scaleX(1.04); opacity: 0.72; }
+            100% { transform: translateY(-13px) scaleX(0.98); opacity: 0.15; }
+        }
+
+        .steam-wisp {
+            animation: steamDrift 2.6s ease-in-out infinite;
+        }
+
+        .coupon-card, .adore-card {
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease, border-color 0.25s ease;
+        }
+
+        .coupon-card:hover, .adore-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 30px rgba(37, 99, 235, 0.12);
+        }
+
+        .coupon-claimed {
+            background-color: #dceeff !important;
+            border-color: #2563eb !important;
+        }
+
+        ::-webkit-scrollbar { width: 7px; }
+        ::-webkit-scrollbar-track { background: #f0f7ff; }
+        ::-webkit-scrollbar-thumb { background: #bdd9f5; border-radius: 9999px; }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-periwinkle selection:text-navyInk relative min-h-screen">
+
+    <!-- Pastel Polka Dots, Ambient Sky SVG & Floating Clouds/Hearts/Popcorn -->
+    <div class="fixed inset-0 pastel-dots z-0"></div>
+    <svg class="fixed top-6 left-4 sm:left-10 w-36 sm:w-44 h-auto opacity-65 pointer-events-none z-0" viewBox="0 0 180 80" fill="none" aria-hidden="true">
+        <path d="M36 58 H142 A20 20 0 0 0 144 18 A34 34 0 0 0 82 12 A26 26 0 0 0 36 32 A14 14 0 0 0 36 58 Z" fill="#ffffff" stroke="#bdd9f5" stroke-width="2.5"/>
+        <circle cx="152" cy="14" r="3" fill="#5b9bd5" opacity="0.65"/>
+        <circle cx="24" cy="18" r="2.5" fill="#2563eb" opacity="0.45"/>
+    </svg>
+    <svg class="fixed top-20 right-4 sm:right-12 w-32 sm:w-40 h-auto opacity-60 pointer-events-none z-0" viewBox="0 0 160 72" fill="none" aria-hidden="true">
+        <path d="M28 52 H128 A17 17 0 0 0 130 18 A28 28 0 0 0 76 13 A22 22 0 0 0 28 31 A12 12 0 0 0 28 52 Z" fill="#ffffff" stroke="#bdd9f5" stroke-width="2.5"/>
+        <path d="M138 46 L140 50 L144 52 L140 54 L138 58 L136 54 L132 52 L136 50 Z" fill="#5b9bd5"/>
+    </svg>
+    <div id="floating-bg-container" aria-hidden="true"></div>
+
+    <!-- Top-Right Customize Trigger -->
+    <div class="fixed top-4 right-4 z-40">
+        <button id="open-customizer-btn" type="button"
+                class="px-4 py-2 rounded-full bg-white/95 hover:bg-glacier border-2 border-periwinkle text-navyInk font-cute text-xs sm:text-sm shadow-sm transition-all duration-200 active:scale-95">
+            ✏️ Customize
+        </button>
+    </div>
+
+    <main class="relative z-10 max-w-2xl mx-auto px-4 sm:px-6 pt-12 pb-20 space-y-12">
+
+        <!-- =================================================================
+             1. ACCOUNTABLE HERO + BUBU & DUDU MAGGI & CHAI COUCH SCENE
+        ================================================================== -->
+        <header class="text-center flex flex-col items-center">
+            <div class="inline-flex flex-wrap items-center justify-center gap-1.5 px-4 py-1.5 rounded-full bg-glacier border border-skyAccent/45 text-navyInk text-xs font-cute font-medium mb-4 shadow-2xs">
+                <span>🍜 Steaming Maggi &amp; Chai Moment</span>
+                <span>•</span>
+                <span>🥟 Golgappe &amp; Momos Promise</span>
+            </div>
+
+            <h1 id="display-hero-headline" class="font-cute text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-navyInk leading-[1.15] mb-3">
+                Madamji, I’m truly sorry...
+            </h1>
+
+            <p id="display-hero-subtitle" class="text-base sm:text-lg text-cocoaLight max-w-md leading-relaxed font-semibold mb-6">
+                I own my mistake completely—no excuses or deflection. Your hurt and disappointment make complete sense, and I want to do the real work to make things right whenever you’re ready.
+            </p>
+
+            <!-- Polaroid Stage with Peeking Ears + Layered Madamji & Dudu Maggi & Chai SVG -->
+            <div class="relative w-full max-w-sm sm:max-w-md mx-auto">
+                <!-- Peeking Madamji Ear & Dudu Brown Bear Ear -->
+                <div class="flex items-end justify-between px-10 -mb-4 relative z-0 pointer-events-none">
+                    <svg class="w-12 h-11" viewBox="0 0 60 54" aria-hidden="true">
+                        <circle cx="30" cy="32" r="20" fill="#1e3a5f" stroke="#142842" stroke-width="2.5"/>
+                        <circle cx="30" cy="34" r="10" fill="#3b6291"/>
+                    </svg>
+                    <svg class="w-12 h-11" viewBox="0 0 60 54" aria-hidden="true">
+                        <circle cx="30" cy="32" r="20" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="2.5"/>
+                        <circle cx="30" cy="34" r="10" fill="#f0f7ff"/>
+                    </svg>
+                </div>
+
+                <div id="hero-bears-stage"
+                     role="button"
+                     tabindex="0"
+                     aria-label="Tap Madamji and Dudu for an accountable peace offering and treat burst"
+                     class="relative z-10 bg-white border-2 border-periwinkle rounded-[2rem] p-3.5 sm:p-4 pb-5 shadow-[0_16px_42px_rgba(37,99,235,0.14)] cursor-pointer select-none transition-all duration-300">
+
+                    <div id="hero-artwork-box" class="relative rounded-[1.5rem] overflow-hidden border-2 border-periwinkle/80 bg-[#27466e] transition-all duration-300">
+                        <!-- High-Craft Layered SVG of Madamji & Dudu with Maggi Bowl & Hot Chai on a Couch -->
+                        <svg id="madamji-dudu-couch-svg" viewBox="0 0 480 340" class="w-full h-auto block" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <radialGradient id="lampGlow" cx="82%" cy="18%" r="48%">
+                                    <stop offset="0%" stop-color="#bdd9f5" stop-opacity="0.54"/>
+                                    <stop offset="55%" stop-color="#5b9bd5" stop-opacity="0.18"/>
+                                    <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+                                </radialGradient>
+                                <linearGradient id="wallSkyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#2c4f7c"/>
+                                    <stop offset="100%" stop-color="#1e3a5f"/>
+                                </linearGradient>
+                                <linearGradient id="couchGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#5b9bd5"/>
+                                    <stop offset="100%" stop-color="#356396"/>
+                                </linearGradient>
+                                <linearGradient id="blanketGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#e3f0fc"/>
+                                    <stop offset="100%" stop-color="#9cc5ec"/>
+                                </linearGradient>
+                                <linearGradient id="maggiNoodleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#fde047"/>
+                                    <stop offset="55%" stop-color="#f59e0b"/>
+                                    <stop offset="100%" stop-color="#d97706"/>
+                                </linearGradient>
+                                <linearGradient id="chaiCupGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#e3f0fc"/>
+                                    <stop offset="100%" stop-color="#9cc5ec"/>
+                                </linearGradient>
+                                <filter id="softSceneShadow" x="-10%" y="-10%" width="120%" height="120%">
+                                    <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#0f233c" flood-opacity="0.28"/>
+                                </filter>
+                            </defs>
+
+                            <!-- Cozy Evening Blue Room Background + Ambient Glow -->
+                            <rect width="480" height="340" fill="url(#wallSkyGrad)"/>
+                            <rect width="480" height="340" fill="url(#lampGlow)"/>
+                            <!-- Subtle Sky Stars & Sparkles on Wall -->
+                            <circle cx="72" cy="54" r="2.2" fill="#e3f0fc" opacity="0.75"/>
+                            <circle cx="128" cy="36" r="1.6" fill="#bdd9f5" opacity="0.65"/>
+                            <circle cx="242" cy="48" r="2" fill="#e3f0fc" opacity="0.7"/>
+                            <path d="M185,68 L187.5,73.5 L193,76 L187.5,78.5 L185,84 L182.5,78.5 L177,76 L182.5,73.5 Z" fill="#bdd9f5" opacity="0.75"/>
+
+                            <!-- Floor & Soft Glow -->
+                            <rect x="0" y="284" width="480" height="56" fill="#172d49"/>
+                            <ellipse cx="240" cy="292" rx="185" ry="10" fill="#5b9bd5" opacity="0.2"/>
+
+                            <!-- Lamp Shade & Stand -->
+                            <polygon points="370,16 430,16 448,78 352,78" fill="#e3f0fc" stroke="#1e3a5f" stroke-width="3" stroke-linejoin="round"/>
+                            <line x1="358" y1="78" x2="442" y2="78" stroke="#5b9bd5" stroke-width="4" stroke-linecap="round"/>
+                            <line x1="400" y1="78" x2="400" y2="216" stroke="#162942" stroke-width="4.5"/>
+                            <ellipse cx="400" cy="216" rx="24" ry="6.5" fill="#162942"/>
+
+                            <!-- Cozy Glacial Blanket on Right -->
+                            <path d="M332,175 Q395,166 438,194 L424,276 L328,276 Z" fill="url(#blanketGrad)" stroke="#1e3a5f" stroke-width="3" stroke-linejoin="round"/>
+                            <line x1="348" y1="184" x2="340" y2="276" stroke="#5b9bd5" stroke-width="2.5" stroke-dasharray="6 4"/>
+                            <line x1="376" y1="180" x2="368" y2="276" stroke="#5b9bd5" stroke-width="2.5" stroke-dasharray="6 4"/>
+                            <line x1="404" y1="184" x2="396" y2="276" stroke="#5b9bd5" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+                            <!-- Couch Back & Cushion -->
+                            <rect x="34" y="138" width="412" height="108" rx="26" fill="url(#couchGrad)" stroke="#1e3a5f" stroke-width="3.5"/>
+                            <rect x="46" y="216" width="388" height="44" rx="18" fill="#4979b0" stroke="#1e3a5f" stroke-width="3.5"/>
+                            <!-- Left Armrest -->
+                            <rect x="20" y="182" width="54" height="108" rx="20" fill="#6aa7df" stroke="#1e3a5f" stroke-width="3.5"/>
+                            <!-- Right Armrest -->
+                            <rect x="406" y="182" width="54" height="108" rx="20" fill="#6aa7df" stroke="#1e3a5f" stroke-width="3.5"/>
+                            <!-- Couch Base -->
+                            <rect x="44" y="256" width="392" height="36" rx="14" fill="#2c4e78" stroke="#1e3a5f" stroke-width="3.5"/>
+
+                            <!-- MADAMJI: White Bear with Dark Ears, Collar & Rosy Cheeks (Left) -->
+                            <g id="madamji-character" filter="url(#softSceneShadow)">
+                                <!-- Dark Ears -->
+                                <circle cx="102" cy="112" r="21" fill="#1e3a5f" stroke="#142842" stroke-width="3.5"/>
+                                <circle cx="194" cy="112" r="21" fill="#1e3a5f" stroke="#142842" stroke-width="3.5"/>
+                                <!-- Body -->
+                                <ellipse cx="148" cy="212" rx="48" ry="44" fill="#ffffff" stroke="#1e3a5f" stroke-width="3.5"/>
+                                <!-- Cobalt Bowtie / Collar -->
+                                <path d="M106,184 Q148,202 190,184 L186,197 Q148,213 110,197 Z" fill="#2563eb" stroke="#1e3a5f" stroke-width="2.5"/>
+                                <circle cx="148" cy="199" r="5.5" fill="#bdd9f5" stroke="#1e3a5f" stroke-width="2"/>
+                                <!-- Head -->
+                                <ellipse cx="148" cy="152" rx="56" ry="48" fill="#ffffff" stroke="#1e3a5f" stroke-width="3.5"/>
+                                <!-- Rosy Cheeks -->
+                                <ellipse cx="106" cy="166" rx="12" ry="7.5" fill="#93c5fd" opacity="0.85"/>
+                                <ellipse cx="190" cy="166" rx="12" ry="7.5" fill="#93c5fd" opacity="0.85"/>
+                                <!-- Dynamic Eyes & Expression -->
+                                <g id="madamji-expression">
+                                    <path id="madamji-eye-l" d="M122,150 Q129,141 136,150" fill="none" stroke="#1e3a5f" stroke-width="3.2" stroke-linecap="round"/>
+                                    <path id="madamji-eye-r" d="M160,150 Q167,141 174,150" fill="none" stroke="#1e3a5f" stroke-width="3.2" stroke-linecap="round"/>
+                                    <path id="madamji-mouth" d="M137,162 Q142,156 148,162 Q154,156 159,162" fill="none" stroke="#1e3a5f" stroke-width="3" stroke-linecap="round"/>
+                                </g>
+                                <!-- Little Arm -->
+                                <path d="M104,205 Q86,225 108,236 Q122,238 126,224" fill="#ffffff" stroke="#1e3a5f" stroke-width="3.2" stroke-linecap="round"/>
+                            </g>
+
+                            <!-- DUDU: Chubby Brown Bear (Right) -->
+                            <g id="dudu-character" filter="url(#softSceneShadow)">
+                                <!-- Brown Bear Ears -->
+                                <circle cx="294" cy="108" r="21" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="3.5"/>
+                                <circle cx="294" cy="109" r="10" fill="#7D5239"/>
+                                <circle cx="386" cy="108" r="21" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="3.5"/>
+                                <circle cx="386" cy="109" r="10" fill="#7D5239"/>
+                                <!-- Chubby Body -->
+                                <ellipse cx="340" cy="212" rx="50" ry="45" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="3.5"/>
+                                <!-- Cream Belly Patch -->
+                                <ellipse cx="340" cy="216" rx="26" ry="22" fill="#f0f7ff" opacity="0.65"/>
+                                <!-- Head -->
+                                <ellipse cx="340" cy="148" rx="56" ry="48" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="3.5"/>
+                                <!-- Cream Muzzle & Cheek Blush -->
+                                <ellipse cx="340" cy="158" rx="20" ry="13" fill="#f0f7ff" opacity="0.88"/>
+                                <ellipse cx="300" cy="162" rx="11" ry="7" fill="#93c5fd" opacity="0.72"/>
+                                <ellipse cx="380" cy="162" rx="11" ry="7" fill="#93c5fd" opacity="0.72"/>
+                                <!-- Glossy Eyes -->
+                                <g id="dudu-expression">
+                                    <circle cx="318" cy="145" r="7" fill="#1e3a5f"/>
+                                    <circle cx="315.5" cy="142.5" r="2.6" fill="#ffffff"/>
+                                    <circle cx="362" cy="145" r="7" fill="#1e3a5f"/>
+                                    <circle cx="359.5" cy="142.5" r="2.6" fill="#ffffff"/>
+                                    <!-- Warm Sincere Smile -->
+                                    <path id="dudu-mouth" d="M330,159 Q340,171 350,159" fill="none" stroke="#1e3a5f" stroke-width="3" stroke-linecap="round"/>
+                                </g>
+                                <!-- Paws Raised Toward Maggi & Chai -->
+                                <path d="M306,192 Q284,174 294,160 Q305,154 316,174" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="3.2" stroke-linecap="round"/>
+                                <path d="M342,196 Q324,180 332,166 Q342,160 352,180" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="3.2" stroke-linecap="round"/>
+                            </g>
+
+                            <!-- STEAMING MAGGI BOWL + HOT CHAI MUG IN FRONT OF THEM -->
+                            <g id="maggi-chai-spread" filter="url(#softSceneShadow)">
+                                <!-- Rising Steam Wisps from Maggi & Chai -->
+                                <path class="steam-wisp" d="M216,204 Q210,192 217,182 Q222,174 216,165" fill="none" stroke="#e3f0fc" stroke-width="2.6" stroke-linecap="round"/>
+                                <path class="steam-wisp" style="animation-delay:0.6s" d="M242,202 Q248,190 241,180 Q236,172 242,162" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+                                <path class="steam-wisp" style="animation-delay:1.1s" d="M304,218 Q299,207 305,198 Q310,190 304,182" fill="none" stroke="#e3f0fc" stroke-width="2.4" stroke-linecap="round"/>
+
+                                <!-- Maggi Noodles Mound -->
+                                <path d="M192,228 Q202,206 224,208 Q242,202 260,208 Q282,206 292,228 Z" fill="url(#maggiNoodleGrad)" stroke="#1e3a5f" stroke-width="3" stroke-linejoin="round"/>
+                                <!-- Curly Noodle Strands & Herbs -->
+                                <path d="M202,221 Q212,213 222,221 Q232,228 242,219 Q252,212 262,220 Q272,227 282,220" fill="none" stroke="#92400e" stroke-width="2.2" stroke-linecap="round"/>
+                                <path d="M208,226 Q220,219 232,226 Q244,232 256,225 Q268,219 278,226" fill="none" stroke="#fef08a" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="226" cy="214" r="2.6" fill="#22c55e"/>
+                                <circle cx="256" cy="215" r="2.6" fill="#22c55e"/>
+                                <circle cx="242" cy="212" r="2.4" fill="#fb7185"/>
+
+                                <!-- Maggi Bowl -->
+                                <path d="M184,228 L300,228 L283,276 Q242,286 201,276 Z" fill="#bdd9f5" stroke="#1e3a5f" stroke-width="3.5" stroke-linejoin="round"/>
+                                <path d="M204,242 Q242,249 280,242" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+                                <ellipse cx="242" cy="228" rx="58" ry="8" fill="#e3f0fc" stroke="#1e3a5f" stroke-width="3"/>
+
+                                <!-- Hot Chai Mug / Kulhad on Right -->
+                                <g id="chai-cup">
+                                    <path d="M318,236 A8,8 0 0,1 318,262" fill="none" stroke="#1e3a5f" stroke-width="3" stroke-linecap="round"/>
+                                    <path d="M286,232 L318,232 L313,274 Q302,280 291,274 Z" fill="url(#chaiCupGrad)" stroke="#1e3a5f" stroke-width="3" stroke-linejoin="round"/>
+                                    <ellipse cx="302" cy="232" rx="16" ry="5" fill="#b47b56" stroke="#1e3a5f" stroke-width="2.4"/>
+                                </g>
+                            </g>
+                        </svg>
+
+                        <!-- Subtle Corner Tags -->
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 border border-periwinkle text-[11px] font-cute text-navyInk shadow-2xs pointer-events-none">
+                            ✨ Madamji
+                        </span>
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-glacier/95 border border-periwinkle text-[11px] font-cute text-navyInk shadow-2xs pointer-events-none">
+                            Dudu 🐻
+                        </span>
+
+                        <!-- Interactive Peace Offering Pop-Up -->
+                        <div id="peace-popup-badge"
+                             class="hidden absolute bottom-3 left-1/2 -translate-x-1/2 w-[90%] px-3.5 py-2 rounded-2xl bg-white/95 border-2 border-cobaltDeep text-xs font-cute text-navyInk shadow-md text-center">
+                            🍜 Hot Maggi &amp; Chai + Golgappe &amp; Momos date unlocked!
+                        </div>
+                    </div>
+
+                    <div class="pt-3.5 px-1 text-center">
+                        <p id="hero-polaroid-caption" class="font-cute text-sm sm:text-base text-navyInk">
+                            “Steaming Maggi &amp; Chai—I own my mistake and want to make things right.” 🍜🫖💙
+                        </p>
+                        <p id="hero-tap-hint" class="text-xs font-cute text-cobaltDeep mt-1">
+                            👆 Tap Madamji &amp; Dudu to wiggle + burst sky hearts, Maggi &amp; Chai
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- =================================================================
+             2. ACCOUNTABLE APOLOGY LETTER WITH PEEKING BEAR EARS & ROLE TOGGLE
+        ================================================================== -->
+        <section id="letter-section" class="scroll-mt-14 pt-4">
+            <div class="relative">
+                <!-- Peeking Bear Ears -->
+                <div class="flex items-end justify-between px-10 -mb-5 relative z-0 pointer-events-none">
+                    <svg class="w-16 h-14" viewBox="0 0 70 60" aria-hidden="true">
+                        <circle cx="35" cy="36" r="24" fill="#1e3a5f" stroke="#142842" stroke-width="3"/>
+                        <circle cx="35" cy="38" r="12" fill="#3b6291"/>
+                    </svg>
+                    <svg class="w-16 h-14" viewBox="0 0 70 60" aria-hidden="true">
+                        <circle cx="35" cy="36" r="24" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="3"/>
+                        <circle cx="35" cy="38" r="13" fill="#f0f7ff"/>
+                    </svg>
+                </div>
+
+                <div class="relative z-10 bg-white border-2 border-periwinkle rounded-[2rem] p-3 sm:p-4 shadow-[0_14px_38px_rgba(37,99,235,0.08)]">
+                    <div class="border-2 border-dotted border-skyAccent/65 rounded-[1.55rem] p-5 sm:p-8 bg-cream/85">
+                        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b-2 border-dashed border-periwinkle">
+                            <h2 id="display-letter-title" class="font-cute text-xl sm:text-2xl font-semibold text-navyInk">
+                                Madamji, I’m truly sorry...
+                            </h2>
+
+                            <!-- Role Toggle: Dudu apologizing to Madamji / Madamji apologizing to Dudu -->
+                            <button id="role-toggle-btn" type="button"
+                                    class="px-3.5 py-1.5 rounded-full bg-glacier hover:bg-periwinkle border border-periwinkle text-cobaltDeep text-xs font-cute font-medium transition-colors">
+                                Switch: Madamji → Dudu ↻
+                            </button>
+                        </div>
+
+                        <div id="display-letter-body" class="space-y-4 text-navyInk/95 text-[15px] sm:text-base leading-[1.85] font-semibold">
+                            <!-- Rendered dynamically -->
+                        </div>
+
+                        <div class="mt-8 pt-5 border-t-2 border-dashed border-periwinkle flex items-center justify-between">
+                            <div>
+                                <p class="text-xs font-cute text-cocoaLight uppercase tracking-wider">Accountable &amp; devoted,</p>
+                                <p id="display-his-name" class="font-cute text-2xl font-semibold text-cobaltDeep mt-0.5">Dudu</p>
+                            </div>
+                            <div class="text-xl select-none">✨🍜🫖🥟💙</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             3. THREE INTERACTIVE FLIP/TAP APPRECIATION CARDS
+        ================================================================== -->
+        <section class="space-y-6">
+            <div class="text-center max-w-md mx-auto space-y-1">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-glacier border border-periwinkle text-cobaltDeep text-xs font-cute font-medium">
+                    ✨ Tap each card to flip
+                </span>
+                <h2 class="font-cute text-2xl sm:text-3xl font-semibold text-navyInk">Why I Adore You</h2>
+            </div>
+
+            <div id="adore-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
+                <!-- Populated dynamically -->
+            </div>
+        </section>
+
+        <!-- =================================================================
+             4. FOUR TAP-TO-CLAIM PEACE OFFERING COUPONS
+        ================================================================== -->
+        <section class="space-y-6">
+            <div class="text-center max-w-lg mx-auto space-y-1.5">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-glacier border border-periwinkle text-cobaltDeep text-xs font-cute font-medium">
+                    🎟️ Tap to Stamp CLAIMED
+                </span>
+                <h2 id="display-offerings-heading" class="font-cute text-2xl sm:text-3xl font-semibold text-navyInk">
+                    Madamji’s Peace Offering Coupons
+                </h2>
+                <p class="text-sm text-cocoaLight font-semibold">
+                    Tap any coupon below to stamp it CLAIMED—steaming Maggi &amp; Chai, Golgappe, and Momos on me whenever you’re ready.
+                </p>
+            </div>
+
+            <div id="offerings-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- Populated dynamically -->
+            </div>
+
+            <p id="claimed-summary" class="text-center text-xs font-cute text-cobaltDeep min-h-[1.25rem] transition-opacity duration-300 opacity-0"></p>
+        </section>
+
+        <!-- =================================================================
+             5. LIVE MOOD SELECTOR + REPLY ACTIONS
+        ================================================================== -->
+        <section>
+            <div id="mood-card-container" class="bg-white border-2 border-periwinkle rounded-[2.2rem] p-7 sm:p-10 text-center shadow-[0_14px_40px_rgba(37,99,235,0.1)] space-y-6 transition-all duration-500">
+                <div class="space-y-1">
+                    <h2 id="display-mood-heading" class="font-cute text-2xl sm:text-3xl font-semibold text-navyInk">
+                        How are you feeling right now?
+                    </h2>
+                    <p class="text-sm text-cocoaLight font-semibold">
+                        Pick where your heart is at—zero rush or pressure 💙
+                    </p>
+                </div>
+
+                <!-- 3 Mood Selector Pills (No "grumpy" wording anywhere) -->
+                <div class="grid grid-cols-3 gap-2.5 sm:gap-3 max-w-md mx-auto">
+                    <button type="button" data-mood="hurt"
+                            class="mood-pill flex flex-col items-center gap-1 p-3 rounded-2xl border-2 border-cobaltDeep bg-glacier text-navyInk font-cute text-xs sm:text-sm scale-[1.03] transition-all duration-200">
+                        <span class="text-xl sm:text-2xl">😔</span>
+                        <span>Still hurt &amp; taking space</span>
+                    </button>
+                    <button type="button" data-mood="thinking"
+                            class="mood-pill flex flex-col items-center gap-1 p-3 rounded-2xl border-2 border-periwinkle bg-cream text-navyInk font-cute text-xs sm:text-sm hover:scale-[1.02] transition-all duration-200">
+                        <span class="text-xl sm:text-2xl">🥺</span>
+                        <span>Thinking things through...</span>
+                    </button>
+                    <button type="button" data-mood="hugs"
+                            class="mood-pill flex flex-col items-center gap-1 p-3 rounded-2xl border-2 border-periwinkle bg-cream text-navyInk font-cute text-xs sm:text-sm hover:scale-[1.02] transition-all duration-200">
+                        <span class="text-xl sm:text-2xl">🤍</span>
+                        <span>Open to talking &amp; hugs</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Mood Message Box -->
+                <div id="mood-status-box" class="bg-cream border-2 border-dashed border-periwinkle rounded-3xl p-4 sm:p-5 max-w-md mx-auto transition-all duration-300">
+                    <div id="mood-emoji-badge" class="text-2xl sm:text-3xl mb-1.5">✨😔🍜🫖🐻</div>
+                    <p id="mood-caption" class="text-xs sm:text-sm font-cute text-navyInk leading-relaxed">
+                        Feeling hurt and upset makes complete sense—I’m taking full ownership, and hot Maggi &amp; Chai are waiting whenever you want them.
+                    </p>
+                </div>
+
+                <!-- Primary Reply Action Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
+                    <button id="btn-ready" type="button"
+                            class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-cobaltDeep hover:bg-navyInk text-white font-cute font-medium text-sm sm:text-base shadow-[0_6px_20px_rgba(37,99,235,0.3)] transition-all duration-200 active:scale-95">
+                        I’m ready to talk / hug 💙
+                    </button>
+                    <button id="btn-space" type="button"
+                            class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-glacier hover:bg-periwinkle text-navyInk font-cute font-medium text-sm sm:text-base border-2 border-periwinkle transition-all duration-200 active:scale-95">
+                        I still need space to process ☁️
+                    </button>
+                </div>
+
+                <!-- Reply Channels Container (SMS, WhatsApp, Copy) -->
+                <div id="response-container" class="hidden pt-2 transition-all duration-300">
+                    <div id="response-card" class="rounded-3xl p-6 text-center space-y-3 border-2">
+                        <div id="response-icon" class="text-3xl"></div>
+                        <h3 id="response-title" class="font-cute text-xl text-navyInk font-semibold"></h3>
+                        <p id="response-body" class="text-sm text-cocoaLight font-semibold leading-relaxed max-w-md mx-auto"></p>
+                        <div id="response-actions" class="pt-2 flex flex-wrap items-center justify-center gap-2.5"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center text-xs font-cute text-cocoaLight/90 pt-2">
+            <p>Made with accountability &amp; care for <span id="footer-her-name" class="text-cobaltDeep">Madamji</span> ✨🍜🫖🥟💙</p>
+        </footer>
+    </main>
+
+    <!-- =====================================================================
+         6. SLIDE-OVER CUSTOMIZE PANEL + STANDALONE HTML BLOB DOWNLOADER
+    ====================================================================== -->
+    <div id="customizer-modal" class="fixed inset-0 z-50 hidden" aria-modal="true" role="dialog">
+        <div id="customizer-backdrop" class="fixed inset-0 bg-navyInk/40 backdrop-blur-xs"></div>
+
+        <div class="fixed inset-y-0 right-0 max-w-md w-full bg-cream shadow-2xl border-l-2 border-periwinkle flex flex-col z-10">
+            <div class="px-6 py-5 border-b-2 border-periwinkle flex items-center justify-between bg-glacier/80">
+                <div>
+                    <h3 class="font-cute text-xl font-semibold text-navyInk">Customize &amp; Export</h3>
+                    <p class="text-xs text-cocoaLight font-semibold mt-0.5">Edit details &amp; download a standalone apology.html</p>
+                </div>
+                <button id="close-customizer-btn" type="button" class="p-2 rounded-full hover:bg-white/70 text-navyInk transition-colors" aria-label="Close customize panel">
+                    ✕
+                </button>
+            </div>
+
+            <div class="p-6 overflow-y-auto flex-1 space-y-4 text-sm">
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label for="input-her-name" class="block text-xs font-cute text-cocoaLight mb-1">Partner’s Name</label>
+                        <input type="text" id="input-her-name" class="w-full px-3.5 py-2 rounded-2xl bg-white border-2 border-periwinkle focus:outline-none focus:border-cobaltDeep text-navyInk font-semibold">
+                    </div>
+                    <div>
+                        <label for="input-his-name" class="block text-xs font-cute text-cocoaLight mb-1">Your Name</label>
+                        <input type="text" id="input-his-name" class="w-full px-3.5 py-2 rounded-2xl bg-white border-2 border-periwinkle focus:outline-none focus:border-cobaltDeep text-navyInk font-semibold">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="input-phone" class="block text-xs font-cute text-cocoaLight mb-1">Your Phone / WhatsApp Number (for SMS &amp; WhatsApp links)</label>
+                    <input type="tel" id="input-phone" placeholder="e.g. +91 98765 43210" class="w-full px-3.5 py-2 rounded-2xl bg-white border-2 border-periwinkle focus:outline-none focus:border-cobaltDeep text-navyInk font-semibold">
+                </div>
+
+                <div>
+                    <label for="input-headline" class="block text-xs font-cute text-cocoaLight mb-1">Headline</label>
+                    <input type="text" id="input-headline" class="w-full px-3.5 py-2 rounded-2xl bg-white border-2 border-periwinkle focus:outline-none focus:border-cobaltDeep text-navyInk font-semibold">
+                </div>
+
+                <div>
+                    <label for="input-hero-subtitle" class="block text-xs font-cute text-cocoaLight mb-1">Hero Subtitle</label>
+                    <textarea id="input-hero-subtitle" rows="2" class="w-full px-3.5 py-2 rounded-2xl bg-white border-2 border-periwinkle focus:outline-none focus:border-cobaltDeep text-navyInk font-semibold leading-relaxed"></textarea>
+                </div>
+
+                <div>
+                    <label for="input-letter-body" class="block text-xs font-cute text-cocoaLight mb-1">Apology Message (separate paragraphs with a blank line)</label>
+                    <textarea id="input-letter-body" rows="5" class="w-full px-3.5 py-2 rounded-2xl bg-white border-2 border-periwinkle focus:outline-none focus:border-cobaltDeep text-navyInk font-semibold leading-relaxed"></textarea>
+                </div>
+            </div>
+
+            <div class="px-6 py-4 border-t-2 border-periwinkle bg-glacier/60 flex items-center justify-between gap-2">
+                <button id="reset-defaults-btn" type="button" class="text-xs font-cute text-cocoaLight hover:text-cobaltDeep underline">
+                    Reset
+                </button>
+                <div class="flex items-center gap-2">
+                    <button id="download-blob-btn" type="button" class="px-4 py-2.5 rounded-full bg-white border-2 border-cobaltDeep text-cobaltDeep hover:bg-glacier text-xs font-cute font-medium transition-colors">
+                        Download apology.html 📥
+                    </button>
+                    <button id="save-customizer-btn" type="button" class="px-5 py-2.5 rounded-full bg-cobaltDeep hover:bg-navyInk text-white text-xs font-cute font-medium transition-colors">
+                        Apply
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Toast -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-navyInk text-cream text-xs font-cute shadow-lg opacity-0 pointer-events-none transition-opacity duration-300">
+        Saved 💙
+    </div>
+
+    <script>
+        const DEFAULT_DATA = {
+            role: "dudu_to_madamji",
+            herName: "Madamji",
+            hisName: "Dudu",
+            phone: "",
+            headline: "Madamji, I’m truly sorry...",
+            heroSubtitle: "I own my mistake completely—no excuses or deflection. Your hurt and disappointment make complete sense, and I want to do the real work to make things right whenever you’re ready.",
+            letterParagraphs: [
+                "I take full responsibility for hurting you and letting you down. You deserve consistent care, patience, and thoughtfulness from me, and I know I fell short.",
+                "There are no excuses on my side—only genuine accountability for how my actions affected you and your trust.",
+                "Whenever you’re ready, I want to listen without defensiveness, learn from this, and back up my words with better actions every day."
+            ],
+            adoreCards: [
+                {
+                    title: "Maggi & Chai Coziness",
+                    frontHint: "Tap to flip 🍜🫖",
+                    backText: "Sharing hot Maggi and steaming Chai beside you on the couch—with zero rush and all my attention.",
+                    iconType: "maggi_chai"
+                },
+                {
+                    title: "Golgappe & Momos Runs",
+                    frontHint: "Tap to flip 🥟✨",
+                    backText: "Chasing crisp Golgappe and hot Momos together and watching your face light up over every bite.",
+                    iconType: "golgappe_momos"
+                },
+                {
+                    title: "Accountable Growth",
+                    frontHint: "Tap to flip 💙",
+                    backText: "Owning my mistakes honestly, listening to your heart, and growing into a steadier partner for us.",
+                    iconType: "accountable_heart"
+                }
+            ],
+            offerings: [
+                {
+                    title: "Steaming Maggi & Hot Chai",
+                    desc: "Fresh, hot Maggi cooked just the way you like it alongside piping-hot Chai while you relax."
+                },
+                {
+                    title: "Crisp Golgappe Treat",
+                    desc: "A full Golgappe round with your favorite tangy, spicy, and sweet pani—zero rush, all yours."
+                },
+                {
+                    title: "Hot Momos & Chutney Feast",
+                    desc: "Steamed or pan-tossed Momos with spicy & smooth chutney brought straight to you on demand."
+                },
+                {
+                    title: "Accountable Listening & Bear Hug",
+                    desc: "Full presence, zero excuses or defensiveness, and as many warm bear hugs as you want whenever you’re ready."
+                }
+            ]
+        };
+
+        const STORAGE_KEY = "madamji_dudu_apology_v4";
+        const CLAIMED_KEY = "madamji_dudu_claimed_v4";
+
+        let appData = loadState();
+        let claimedIndices = loadClaimed();
+        let flippedCards = {};
+        let currentMood = "hurt";
+        let tapCount = 0;
+
+        function loadState() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) return { ...DEFAULT_DATA, ...JSON.parse(raw) };
+            } catch (e) {}
+            return JSON.parse(JSON.stringify(DEFAULT_DATA));
+        }
+
+        function saveState() {
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appData)); } catch (e) {}
+        }
+
+        function loadClaimed() {
+            try {
+                const raw = localStorage.getItem(CLAIMED_KEY);
+                return raw ? JSON.parse(raw) : [];
+            } catch (e) { return []; }
+        }
+
+        function saveClaimed() {
+            try { localStorage.setItem(CLAIMED_KEY, JSON.stringify(claimedIndices)); } catch (e) {}
+        }
+
+        function getMiniBearSvg(type) {
+            if (type === "maggi_chai") {
+                return `
+                <svg viewBox="0 0 124 86" class="w-28 h-16 mx-auto" aria-hidden="true">
+                    <path d="M46,24 Q42,16 47,10" fill="none" stroke="#5b9bd5" stroke-width="2.2" stroke-linecap="round"/>
+                    <path d="M84,26 Q80,18 85,12" fill="none" stroke="#5b9bd5" stroke-width="2.2" stroke-linecap="round"/>
+                    <circle cx="24" cy="36" r="7.5" fill="#1e3a5f"/>
+                    <circle cx="44" cy="36" r="7.5" fill="#1e3a5f"/>
+                    <ellipse cx="34" cy="50" rx="16" ry="13.5" fill="#FFFFFF" stroke="#1e3a5f" stroke-width="2.2"/>
+                    <ellipse cx="25" cy="54" rx="4" ry="2.4" fill="#93c5fd"/>
+                    <path d="M44,44 Q55,36 66,44 Z" fill="#f59e0b" stroke="#1e3a5f" stroke-width="2"/>
+                    <path d="M42,44 L68,44 L64,58 L46,58 Z" fill="#bdd9f5" stroke="#1e3a5f" stroke-width="2.2" stroke-linejoin="round"/>
+                    <rect x="74" y="42" width="16" height="16" rx="3" fill="#e3f0fc" stroke="#1e3a5f" stroke-width="2.2"/>
+                    <path d="M90,45 A4,4 0 0,1 90,55" fill="none" stroke="#1e3a5f" stroke-width="2"/>
+                    <circle cx="98" cy="36" r="7.5" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="2"/>
+                    <circle cx="114" cy="36" r="7.5" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="2"/>
+                    <ellipse cx="106" cy="50" rx="14" ry="12" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="2.2"/>
+                </svg>`;
+            }
+            if (type === "golgappe_momos") {
+                return `
+                <svg viewBox="0 0 124 86" class="w-28 h-16 mx-auto" aria-hidden="true">
+                    <circle cx="24" cy="36" r="7.5" fill="#1e3a5f"/>
+                    <circle cx="44" cy="36" r="7.5" fill="#1e3a5f"/>
+                    <ellipse cx="34" cy="50" rx="16" ry="13.5" fill="#FFFFFF" stroke="#1e3a5f" stroke-width="2.2"/>
+                    <ellipse cx="38" cy="64" rx="11" ry="7.5" fill="#e2b878" stroke="#1e3a5f" stroke-width="2.2"/>
+                    <circle cx="38" cy="62" r="3" fill="#3b82f6"/>
+                    <path d="M56,64 Q64,48 72,64 Z" fill="#f8fafc" stroke="#1e3a5f" stroke-width="2.2" stroke-linejoin="round"/>
+                    <path d="M72,64 Q80,48 88,64 Z" fill="#f8fafc" stroke="#1e3a5f" stroke-width="2.2" stroke-linejoin="round"/>
+                    <circle cx="94" cy="36" r="7.5" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="2"/>
+                    <circle cx="112" cy="36" r="7.5" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="2"/>
+                    <ellipse cx="103" cy="50" rx="15" ry="13" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="2.2"/>
+                </svg>`;
+            }
+            return `
+            <svg viewBox="0 0 124 86" class="w-28 h-16 mx-auto" aria-hidden="true">
+                <path d="M62,10 C56,4 47,9 51,17 L62,27 L73,17 C77,9 68,4 62,10 Z" fill="#2563eb"/>
+                <circle cx="32" cy="38" r="7.5" fill="#1e3a5f"/>
+                <circle cx="50" cy="38" r="7.5" fill="#1e3a5f"/>
+                <ellipse cx="41" cy="53" rx="17" ry="14.5" fill="#FFFFFF" stroke="#1e3a5f" stroke-width="2.2"/>
+                <circle cx="72" cy="38" r="7.5" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="2"/>
+                <circle cx="90" cy="38" r="7.5" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="2"/>
+                <ellipse cx="81" cy="53" rx="17" ry="14.5" fill="#9C6B4E" stroke="#1e3a5f" stroke-width="2.2"/>
+            </svg>`;
+        }
+
+        function updateMoodDisplay(mood) {
+            const captionEl = document.getElementById("mood-caption");
+            const badgeEl = document.getElementById("mood-emoji-badge");
+            const heroCaptionEl = document.getElementById("hero-polaroid-caption");
+            const heroBoxEl = document.getElementById("hero-artwork-box");
+            const statusBoxEl = document.getElementById("mood-status-box");
+
+            if (mood === "hurt") {
+                badgeEl.textContent = "✨😔🍜🫖🐻";
+                captionEl.textContent = `Feeling hurt and upset makes complete sense—${appData.hisName} owns the mistake and has hot Maggi, Chai, Golgappe & Momos ready whenever ${appData.herName} wants.`;
+                heroCaptionEl.textContent = `“I own my mistake—hot Maggi & Chai are here for ${appData.herName}.” 🍜🫖💙`;
+                heroBoxEl.classList.remove("ring-4", "ring-cobaltDeep/50");
+                statusBoxEl.className = "bg-cream border-2 border-dashed border-periwinkle rounded-3xl p-4 sm:p-5 max-w-md mx-auto transition-all duration-300";
+            } else if (mood === "thinking") {
+                badgeEl.textContent = "✨🥺🥟🫖🐻";
+                captionEl.textContent = "Taking space to process is completely valid—no rushing at all. Steaming Chai and a calm, accountable ear are right here.";
+                heroCaptionEl.textContent = `“Take all the space you need—Chai & Momos wait patiently.” 🥺🥟🫖`;
+                heroBoxEl.classList.remove("ring-4", "ring-cobaltDeep/50");
+                statusBoxEl.className = "bg-butter/65 border-2 border-dashed border-skyAccent rounded-3xl p-4 sm:p-5 max-w-md mx-auto transition-all duration-300";
+            } else {
+                badgeEl.textContent = "✨💙🍜🥟🐻";
+                captionEl.textContent = "Open to talking & hugs! Accountable care, warm Maggi & Chai, Golgappe, and Momos are ready whenever you say the word.";
+                heroCaptionEl.textContent = `“Ready for hugs, Maggi, Chai, Golgappe & Momos! 💙🍜🥟”`;
+                heroBoxEl.classList.add("ring-4", "ring-cobaltDeep/50");
+                statusBoxEl.className = "bg-glacier border-2 border-solid border-cobaltDeep rounded-3xl p-4 sm:p-5 max-w-md mx-auto transition-all duration-300";
+            }
+        }
+
+        function renderPage() {
+            document.title = `${appData.headline} 🍜🫖🥟💙`;
+            document.getElementById("display-hero-headline").textContent = appData.headline;
+            document.getElementById("display-hero-subtitle").textContent = appData.heroSubtitle;
+            document.getElementById("display-letter-title").textContent = appData.headline;
+            document.getElementById("display-his-name").textContent = appData.hisName;
+            document.getElementById("footer-her-name").textContent = appData.herName;
+            document.getElementById("display-offerings-heading").textContent = `${appData.herName}’s Peace Offering Coupons`;
+
+            const roleBtn = document.getElementById("role-toggle-btn");
+            roleBtn.textContent = appData.role === "dudu_to_madamji"
+                ? "Switch: Madamji → Dudu ↻"
+                : "Switch: Dudu → Madamji ↻";
+
+            const letterContainer = document.getElementById("display-letter-body");
+            letterContainer.innerHTML = "";
+            appData.letterParagraphs.forEach(para => {
+                if (para.trim()) {
+                    const p = document.createElement("p");
+                    p.textContent = para.trim();
+                    letterContainer.appendChild(p);
+                }
+            });
+
+            // 3 Flip/Tap Appreciation Cards
+            const adoreGrid = document.getElementById("adore-grid");
+            adoreGrid.innerHTML = "";
+            appData.adoreCards.forEach((card, idx) => {
+                const flipped = !!flippedCards[idx];
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = `adore-card text-center rounded-[1.8rem] p-5 border-2 ${flipped ? "bg-glacier border-cobaltDeep" : "bg-white border-periwinkle"} shadow-[0_8px_24px_rgba(37,99,235,0.06)] flex flex-col items-center justify-between min-h-[195px] focus:outline-none`;
+
+                if (!flipped) {
+                    btn.innerHTML = `
+                        <div class="w-full pt-1">${getMiniBearSvg(card.iconType)}</div>
+                        <div class="space-y-1 mt-2">
+                            <h3 class="font-cute text-lg font-semibold text-navyInk">${escapeHtml(card.title)}</h3>
+                            <p class="text-xs font-cute text-cobaltDeep">${escapeHtml(card.frontHint)}</p>
+                        </div>
+                    `;
+                } else {
+                    btn.innerHTML = `
+                        <div class="flex-1 flex flex-col items-center justify-center space-y-2 py-1">
+                            <span class="text-lg">✨💙🍜🥟🐻</span>
+                            <h3 class="font-cute text-base font-semibold text-navyInk">${escapeHtml(card.title)}</h3>
+                            <p class="text-xs sm:text-sm text-navyInk/90 font-semibold leading-relaxed">${escapeHtml(card.backText)}</p>
+                        </div>
+                        <span class="text-[11px] font-cute text-cobaltDeep/85 mt-2">Tap to flip back ↺</span>
+                    `;
+                }
+
+                btn.addEventListener("click", () => {
+                    flippedCards[idx] = !flippedCards[idx];
+                    renderPage();
+                });
+                adoreGrid.appendChild(btn);
+            });
+
+            // 4 Tap-to-Claim Peace Offering Coupons
+            const offGrid = document.getElementById("offerings-grid");
+            offGrid.innerHTML = "";
+            appData.offerings.forEach((offer, idx) => {
+                const isClaimed = claimedIndices.includes(idx);
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = `coupon-card text-left relative rounded-[1.6rem] p-5 border-2 border-dashed ${isClaimed ? "coupon-claimed" : "bg-white border-periwinkle hover:border-cobaltDeep"} flex flex-col justify-between min-h-[135px] focus:outline-none shadow-2xs`;
+
+                btn.innerHTML = `
+                    <div>
+                        <div class="flex items-start justify-between gap-2 mb-1.5">
+                            <h3 class="font-cute text-base sm:text-lg font-semibold text-navyInk leading-snug">${escapeHtml(offer.title)}</h3>
+                            ${isClaimed
+                                ? `<span class="stamp-badge shrink-0 px-3 py-1 rounded-full bg-cobaltDeep text-white text-[11px] font-cute tracking-wide shadow-2xs">CLAIMED ♥</span>`
+                                : `<span class="shrink-0 px-2.5 py-0.5 rounded-full bg-butter text-navyInk text-[11px] font-cute">Tap to claim</span>`
+                            }
+                        </div>
+                        <p class="text-xs sm:text-sm text-cocoaLight font-semibold leading-relaxed">${escapeHtml(offer.desc)}</p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-dashed border-periwinkle flex items-center justify-between text-[11px] font-cute text-cocoaLight">
+                        <span>🐾 Peace Coupon #${idx + 1}</span>
+                        <span>${isClaimed ? "Stamped!" : "Valid anytime"}</span>
+                    </div>
+                `;
+
+                btn.addEventListener("click", (e) => {
+                    if (claimedIndices.includes(idx)) {
+                        claimedIndices = claimedIndices.filter(i => i !== idx);
+                    } else {
+                        claimedIndices.push(idx);
+                        spawnBurst(e.clientX, e.clientY);
+                        showToast("Coupon stamped CLAIMED ♥");
+                    }
+                    saveClaimed();
+                    renderPage();
+                });
+                offGrid.appendChild(btn);
+            });
+
+            const summaryEl = document.getElementById("claimed-summary");
+            if (claimedIndices.length > 0) {
+                summaryEl.textContent = `${claimedIndices.length} peace ${claimedIndices.length === 1 ? "coupon" : "coupons"} stamped CLAIMED ♥`;
+                summaryEl.classList.remove("opacity-0");
+            } else {
+                summaryEl.classList.add("opacity-0");
+            }
+
+            updateMoodDisplay(currentMood);
+        }
+
+        // Role Toggle Button on Letter
+        document.getElementById("role-toggle-btn").addEventListener("click", () => {
+            if (appData.role === "dudu_to_madamji") {
+                appData.role = "madamji_to_dudu";
+                appData.herName = "Dudu";
+                appData.hisName = "Madamji";
+                appData.headline = "Dudu, I’m truly sorry...";
+            } else {
+                appData.role = "dudu_to_madamji";
+                appData.herName = "Madamji";
+                appData.hisName = "Dudu";
+                appData.headline = "Madamji, I’m truly sorry...";
+            }
+            saveState();
+            renderPage();
+            showToast(`Switched to ${appData.hisName} apologizing to ${appData.herName} 💙`);
+        });
+
+        // Hero Tap-to-Wiggle + Heart/Treat Burst
+        const heroStage = document.getElementById("hero-bears-stage");
+        const peacePopup = document.getElementById("peace-popup-badge");
+
+        function triggerHeroWiggle(clientX, clientY) {
+            tapCount++;
+            heroStage.classList.remove("anim-wiggle");
+            void heroStage.offsetWidth;
+            heroStage.classList.add("anim-wiggle");
+
+            const rect = heroStage.getBoundingClientRect();
+            const x = clientX || rect.left + rect.width / 2;
+            const y = clientY || rect.top + rect.height / 2;
+            spawnBurst(x, y);
+
+            const messages = [
+                "🍜 Steaming Maggi & Hot Chai ready whenever you say so!",
+                "🥟 Crisp Golgappe & hot Momos treat unlocked with zero rush!",
+                "💙 Full accountability + calm listening waiting with zero excuses!",
+                "🫖 Cozy couch blankets, Chai & warm bear hugs whenever you’re ready!"
+            ];
+            peacePopup.textContent = messages[(tapCount - 1) % messages.length];
+            peacePopup.classList.remove("hidden");
+            document.getElementById("hero-tap-hint").textContent = `✨ Peace offering #${tapCount} popped! Tap again for more`;
+        }
+
+        heroStage.addEventListener("click", (e) => triggerHeroWiggle(e.clientX, e.clientY));
+        heroStage.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                triggerHeroWiggle();
+            }
+        });
+
+        // Mood Pills
+        document.querySelectorAll(".mood-pill").forEach(pill => {
+            pill.addEventListener("click", (e) => {
+                currentMood = pill.getAttribute("data-mood");
+                document.querySelectorAll(".mood-pill").forEach(p => {
+                    const active = p.getAttribute("data-mood") === currentMood;
+                    p.className = active
+                        ? "mood-pill flex flex-col items-center gap-1 p-3 rounded-2xl border-2 border-cobaltDeep bg-glacier text-navyInk font-cute text-xs sm:text-sm scale-[1.03] transition-all duration-200"
+                        : "mood-pill flex flex-col items-center gap-1 p-3 rounded-2xl border-2 border-periwinkle bg-cream text-navyInk font-cute text-xs sm:text-sm hover:scale-[1.02] transition-all duration-200";
+                });
+                updateMoodDisplay(currentMood);
+                if (currentMood === "hugs") spawnBurst(e.clientX, e.clientY);
+            });
+        });
+
+        // Reply Buttons (SMS, WhatsApp, Copy)
+        const responseContainer = document.getElementById("response-container");
+        const responseCard = document.getElementById("response-card");
+        const responseIcon = document.getElementById("response-icon");
+        const responseTitle = document.getElementById("response-title");
+        const responseBody = document.getElementById("response-body");
+        const responseActions = document.getElementById("response-actions");
+
+        document.getElementById("btn-ready").addEventListener("click", (e) => {
+            currentMood = "hugs";
+            renderPage();
+            spawnBurst(e.clientX, e.clientY);
+
+            responseContainer.classList.remove("hidden");
+            responseCard.className = "rounded-3xl p-6 text-center space-y-3 border-2 bg-glacier/85 border-cobaltDeep";
+            responseIcon.textContent = "✨🍜🫖🥟💙";
+            responseTitle.textContent = `I’m right here, ${appData.herName}—ready to listen and make things right.`;
+            responseBody.textContent = "Send a quick message below or copy a reply whenever you feel comfortable.";
+            responseActions.innerHTML = "";
+
+            const claimedTitles = claimedIndices.map(i => appData.offerings[i]?.title).filter(Boolean);
+            const replyText = claimedTitles.length > 0
+                ? `Hey ${appData.hisName} 💙 I’m open to talking/hugging—and I’m claiming: ${claimedTitles.join(", ")}!`
+                : `Hey ${appData.hisName} 💙 I’m open to talking/hugging when you are!`;
+
+            if (appData.phone && appData.phone.trim()) {
+                const cleanPhone = appData.phone.replace(/[^\d+]/g, "");
+                const waDigits = appData.phone.replace(/[^\d]/g, "");
+
+                const waLink = document.createElement("a");
+                waLink.href = `https://wa.me/${waDigits}?text=${encodeURIComponent(replyText)}`;
+                waLink.target = "_blank";
+                waLink.rel = "noopener noreferrer";
+                waLink.className = "inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#25D366] text-white text-xs font-cute font-medium hover:opacity-90 transition-opacity";
+                waLink.textContent = `WhatsApp ${appData.hisName} 💬`;
+                responseActions.appendChild(waLink);
+
+                const smsLink = document.createElement("a");
+                smsLink.href = `sms:${cleanPhone}?body=${encodeURIComponent(replyText)}`;
+                smsLink.className = "inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-cobaltDeep text-white text-xs font-cute font-medium hover:bg-navyInk transition-colors";
+                smsLink.textContent = "Send SMS 💌";
+                responseActions.appendChild(smsLink);
+            }
+
+            const copyBtn = document.createElement("button");
+            copyBtn.type = "button";
+            copyBtn.className = "inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-white border-2 border-periwinkle text-navyInk text-xs font-cute font-medium hover:border-cobaltDeep transition-colors";
+            copyBtn.textContent = "Copy reply 📋";
+            copyBtn.addEventListener("click", () => {
+                copyTextFallback(replyText);
+                showToast("Reply copied! 💙");
+            });
+            responseActions.appendChild(copyBtn);
+        });
+
+        document.getElementById("btn-space").addEventListener("click", () => {
+            currentMood = "thinking";
+            renderPage();
+            responseContainer.classList.remove("hidden");
+            responseCard.className = "rounded-3xl p-6 text-center space-y-2 border-2 bg-glacier/85 border-periwinkle";
+            responseIcon.textContent = "🐻☁️🫖💙";
+            responseTitle.textContent = "Take all the space you need.";
+            responseBody.textContent = "No pressure or rushing at all. I take full responsibility and will be right here patiently whenever you’re ready.";
+            responseActions.innerHTML = "";
+        });
+
+        // Customizer Panel & Blob Exporter
+        const modal = document.getElementById("customizer-modal");
+
+        function openModal() {
+            document.getElementById("input-her-name").value = appData.herName;
+            document.getElementById("input-his-name").value = appData.hisName;
+            document.getElementById("input-phone").value = appData.phone || "";
+            document.getElementById("input-headline").value = appData.headline;
+            document.getElementById("input-hero-subtitle").value = appData.heroSubtitle;
+            document.getElementById("input-letter-body").value = appData.letterParagraphs.join("\n\n");
+            modal.classList.remove("hidden");
+        }
+
+        function closeModal() {
+            modal.classList.add("hidden");
+        }
+
+        function applyFormChanges() {
+            appData.herName = document.getElementById("input-her-name").value.trim() || "Madamji";
+            appData.hisName = document.getElementById("input-his-name").value.trim() || "Dudu";
+            appData.phone = document.getElementById("input-phone").value.trim();
+            appData.headline = document.getElementById("input-headline").value.trim() || `${appData.herName}, I’m truly sorry...`;
+            appData.heroSubtitle = document.getElementById("input-hero-subtitle").value.trim();
+            const rawParas = document.getElementById("input-letter-body").value.split(/\n\s*\n/).filter(p => p.trim());
+            if (rawParas.length > 0) appData.letterParagraphs = rawParas;
+            saveState();
+            renderPage();
+        }
+
+        document.getElementById("open-customizer-btn").addEventListener("click", openModal);
+        document.getElementById("close-customizer-btn").addEventListener("click", closeModal);
+        document.getElementById("customizer-backdrop").addEventListener("click", closeModal);
+
+        document.getElementById("save-customizer-btn").addEventListener("click", () => {
+            applyFormChanges();
+            closeModal();
+            showToast("Updated! 💙");
+        });
+
+        document.getElementById("reset-defaults-btn").addEventListener("click", () => {
+            appData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+            claimedIndices = [];
+            flippedCards = {};
+            saveState();
+            saveClaimed();
+            renderPage();
+            openModal();
+            showToast("Reset to default ✨");
+        });
+
+        document.getElementById("download-blob-btn").addEventListener("click", () => {
+            applyFormChanges();
+            const docClone = document.documentElement.cloneNode(true);
+            const m = docClone.querySelector("#customizer-modal");
+            if (m) m.classList.add("hidden");
+            const serialized = JSON.stringify(appData, null, 4);
+            let htmlOut = "<!DOCTYPE html>\n" + docClone.outerHTML;
+            htmlOut = htmlOut.replace(
+                /const DEFAULT_DATA = \{[\s\S]*?\n        \};/,
+                `const DEFAULT_DATA = ${serialized};`
+            );
+            const blob = new Blob([htmlOut], { type: "text/html;charset=utf-8" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = "apology.html";
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            showToast("Downloaded apology.html 📥");
+        });
+
+        function spawnBurst(x, y) {
+            const items = ["💙", "🍜", "🫖", "🥟", "✨"];
+            for (let i = 0; i < 6; i++) {
+                const span = document.createElement("span");
+                span.className = "pop-heart text-base sm:text-lg";
+                span.textContent = items[i % items.length];
+                span.style.left = `${(x || window.innerWidth / 2) + (Math.random() - 0.5) * 70}px`;
+                span.style.top = `${(y || window.innerHeight / 2) + (Math.random() - 0.5) * 30}px`;
+                document.body.appendChild(span);
+                setTimeout(() => span.remove(), 1250);
+            }
+        }
+
+        function initFloatingBg() {
+            const container = document.getElementById("floating-bg-container");
+            const symbols = ["💙", "🍜", "🫖", "🥟", "☁️"];
+            for (let i = 0; i < 14; i++) {
+                const div = document.createElement("div");
+                div.className = "floating-item text-sm sm:text-base select-none";
+                div.textContent = symbols[i % symbols.length];
+                div.style.left = `${Math.random() * 96}vw`;
+                div.style.animationDuration = `${16 + Math.random() * 12}s`;
+                div.style.animationDelay = `${-Math.random() * 24}s`;
+                container.appendChild(div);
+            }
+        }
+
+        function escapeHtml(str) {
+            return String(str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;");
+        }
+
+        function copyTextFallback(text) {
+            const ta = document.createElement("textarea");
+            ta.value = text;
+            ta.style.position = "fixed";
+            ta.style.left = "-9999px";
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand("copy"); } catch (e) {}
+            document.body.removeChild(ta);
+        }
+
+        let toastTimer;
+        function showToast(msg) {
+            const toast = document.getElementById("toast");
+            toast.textContent = msg;
+            toast.classList.remove("opacity-0");
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.add("opacity-0"), 2400);
+        }
+
+        window.addEventListener("DOMContentLoaded", () => {
+            renderPage();
+            initFloatingBg();
+        });
+    </script>
+</body>
+</html>
+```
